@@ -1,0 +1,18 @@
+BUSINESS ANALYSIS SUMMARY
+========================================
+
+Total Customers: 500
+Churn Rate: 10.60%
+
+Churn by Contract:
+  Month-to-month: 20.6%
+  One year: 4.3%
+  Two year: 6.9%
+
+Model AUC-ROC: 0.996
+
+Top Predictors:
+  Tenure: 64.8%
+  Contract_Encoded: 13.5%
+  MonthlyCharges: 12.7%
+  TotalCharges: 9.0%
